@@ -56,7 +56,7 @@ interface <strong>Document</strong> : <a href='Node.html'>Node</a> {<span class=
 };</span><span class=def>
 <a href='Document.html'>Document</a> includes <a href='XPathEvaluatorBase.html'>XPathEvaluatorBase</a>;</span></code></pre>
   <p>This interface is extended in the following specifications:</p>
-  <ul class=long>
+  <ul>
     <li><a href="https:&#x2F;&#x2F;drafts.css-houdini.org&#x2F;font-metrics-api-1&#x2F;">Font Metrics API Level 1</a><pre class=webidl><code><span class=def>partial interface <strong>Document</strong> {<span class=def id=operation-measureElement-Element>
     <a href='FontMetrics.html'>FontMetrics</a> <strong>measureElement</strong>(<a href='Element.html'>Element</a> <strong>element</strong>);</span><span class=def id=operation-measureText-DOMString-StylePropertyMapReadOnly>
     <a href='FontMetrics.html'>FontMetrics</a> <strong>measureText</strong>(<span class=primitive>DOMString</span> <strong>text</strong>, <a href='StylePropertyMapReadOnly.html'>StylePropertyMapReadOnly</a> <strong>styleMap</strong>);</span>
@@ -154,9 +154,6 @@ partial interface <strong>Document</strong> {<span class=def id=operation-hasUnp
 <li><a href="https:&#x2F;&#x2F;privacycg.github.io&#x2F;storage-access&#x2F;">The Storage Access API</a><pre class=webidl><code><span class=def>partial interface <strong>Document</strong> {<span class=def id=operation-hasStorageAccess>
   Promise&lt;<span class=primitive>boolean</span>&gt; <strong>hasStorageAccess</strong>();</span><span class=def id=operation-requestStorageAccess>
   Promise&lt;<span class=primitive>undefined</span>&gt; <strong>requestStorageAccess</strong>();</span>
-};</span></code></pre></li>
-<li><a href="https:&#x2F;&#x2F;webmachinelearning.github.io&#x2F;webmcp&#x2F;#document-extension">WebMCP</a><pre class=webidl><code><span class=def>partial interface <strong>Document</strong> {<span class=def id=attribute-modelContext>
-  [SecureContext, SameObject] readonly attribute <a href='ModelContext.html'>ModelContext</a> <strong>modelContext</strong>;</span>
 };</span></code></pre></li>
 <li><a href="https:&#x2F;&#x2F;wicg.github.io&#x2F;nav-speculation&#x2F;prerendering.html#prerendering-navigables">Prerendering Revamped</a><pre class=webidl><code><span class=def>partial interface <strong>Document</strong> {<span class=def id=attribute-prerendering>
     readonly attribute <span class=primitive>boolean</span> <strong>prerendering</strong>;</span><span class=def id=attribute-onprerenderingchange><span class="comment">
@@ -449,8 +446,7 @@ interface <strong>Document</strong> : <a href='Node.html'>Node</a> {<span class=
   attribute <a href='EventHandler.html'>EventHandler</a> <strong>onwheel</strong>;</span><span class=def id=operation-hasUnpartitionedCookieAccess>
   Promise&lt;<span class=primitive>boolean</span>&gt; <strong>hasUnpartitionedCookieAccess</strong>();</span><span class=def id=operation-hasStorageAccess>
   Promise&lt;<span class=primitive>boolean</span>&gt; <strong>hasStorageAccess</strong>();</span><span class=def id=operation-requestStorageAccess>
-  Promise&lt;<span class=primitive>undefined</span>&gt; <strong>requestStorageAccess</strong>();</span><span class=def id=attribute-modelContext>
-  [SecureContext, SameObject] readonly attribute <a href='ModelContext.html'>ModelContext</a> <strong>modelContext</strong>;</span><span class=def id=attribute-prerendering>
+  Promise&lt;<span class=primitive>undefined</span>&gt; <strong>requestStorageAccess</strong>();</span><span class=def id=attribute-prerendering>
     readonly attribute <span class=primitive>boolean</span> <strong>prerendering</strong>;</span><span class=def id=attribute-onprerenderingchange><span class="comment">
 
     &#x2F;&#x2F; Under &quot;special event handler IDL attributes that only apply to Document objects&quot;
@@ -536,13 +532,12 @@ interface <strong>Document</strong> : <a href='Node.html'>Node</a> {<span class=
   </ul>
 </section>
   <section><h3>Referring specifications</h3>
-  <ul class=long>
+  <ul>
     <li><a href="https:&#x2F;&#x2F;drafts.css-houdini.org&#x2F;font-metrics-api-1&#x2F;">Font Metrics API Level 1</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;fullscreen.spec.whatwg.org&#x2F;">Fullscreen API Standard</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;html.spec.whatwg.org&#x2F;multipage&#x2F;">HTML Standard</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;privacycg.github.io&#x2F;saa-non-cookie-storage&#x2F;">Extending Storage Access API (SAA) to non-cookie storage</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;privacycg.github.io&#x2F;storage-access&#x2F;">The Storage Access API</a> refers to <code>Document</code></li>
-<li><a href="https:&#x2F;&#x2F;webmachinelearning.github.io&#x2F;webmcp&#x2F;">WebMCP</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;wicg.github.io&#x2F;nav-speculation&#x2F;prerendering.html">Prerendering Revamped</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;wicg.github.io&#x2F;page-lifecycle&#x2F;">Page Lifecycle</a> refers to <code>Document</code></li>
 <li><a href="https:&#x2F;&#x2F;wicg.github.io&#x2F;scroll-to-text-fragment&#x2F;">URL Fragment Text Directives</a> refers to <code>Document</code></li>
